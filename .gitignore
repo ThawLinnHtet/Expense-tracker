@@ -1,0 +1,99 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google OAuth credentials (IMPORTANT: Never commit this!)
+client_secret.json
+client_secret_*.json
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+
+# Additional ignores for Java / Maven /Node / IDEs
+# Maven build output
+target/
+
+# Build directories
+out/
+bin/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Java keystore / keys
+*.jks
+*.keystore
+*.p12
+
+# Environment files
+.env
+
+# IDE caches
+.idea/
+.vscode/
+*.iml
+
+# JetBrains project files
+*.iws
+
+# Logs and runtime files
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore the built resources in target (keeps generated files out of VCS)
+target/**
